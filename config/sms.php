@@ -15,5 +15,10 @@ return [
             'api_key' => env('SMS_SMSIR_KEY'),
         ],
 
+        'farazsms' => [
+            'from' => env('SMS_FARAZSMS_FROM', ''),
+            'api_key' => env('SMS_FARAZSMS_KEY'),
+        ],
+
     ],
 ];
